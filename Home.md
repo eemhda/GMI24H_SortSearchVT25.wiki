@@ -1,7 +1,7 @@
 # AlgorithmLib/
 Denna katalog innehåller biblioteket med algoritmer:
-**SortingManager.cs: **Innehåller implementationer av olika sorteringsalgoritmer.
-**SearchingManager.cs: **Innehåller implementationer av olika sökalgoritmer.
+**SortingManager.cs:** Innehåller implementationer av olika sorteringsalgoritmer.
+**SearchingManager.cs:** Innehåller implementationer av olika sökalgoritmer.
 
 Dessa klasser är avsedda att användas för att jämföra prestanda och effektivitet hos olika algoritmer.
 
