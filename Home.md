@@ -13,7 +13,7 @@ Dessa klasser är avsedda att användas för att jämföra prestanda och effekti
 Denna katalog innehåller laborationskoden:
 
 
-**Program.cs: **Huvudprogrammet som kör laborationen.
+**Program.cs:** Huvudprogrammet som kör laborationen.
 
 
 **LogEntry.cs:** En modellklass som representerar en rad i loggfilen som ger struktur åt varje loggrad så att den kan sorteras och analyseras på olika sätt. Innehåller även ToString för att skriva ut posten i korrekt format.
